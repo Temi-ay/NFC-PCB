@@ -2,9 +2,14 @@
 
 A Christmas ornament with an NFC PCB inside it, Tapping your phone on it should lead you to a Christmas Website(yet to make that) and light up the led.
 ## ScreenShot
+Schematics
+![Schematic](Screenshot1.png)
 
-![Schematic]()
-![PCB]()
+PCB
+![PCB](Screenshot2.png)
+
+Model
+![Model](Screenshot.png)
 
 ## Part Used
 NFC Chip
