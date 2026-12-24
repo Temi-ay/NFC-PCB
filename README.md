@@ -1,6 +1,10 @@
 # Snowflake NFC Ornament
 
 A Christmas ornament with an NFC PCB inside it, Tapping your phone on it should lead you to a Christmas Website(yet to make that) and light up the led.
+## ScreenShot
+
+![Schematic]()
+![PCB]()
 
 ## Part Used
 NFC Chip
