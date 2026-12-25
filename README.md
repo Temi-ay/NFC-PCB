@@ -12,7 +12,7 @@ Model
 ![Model](Screenshot.png)
 
 ## Bill of material 
-![Bill]()
+![Bill](Screenshot3.png)
 ## Part Used
 NFC Chip
 LED
