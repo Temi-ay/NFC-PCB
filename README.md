@@ -11,6 +11,8 @@ PCB
 Model
 ![Model](Screenshot.png)
 
+## Bill of material 
+![Bill]()
 ## Part Used
 NFC Chip
 LED
